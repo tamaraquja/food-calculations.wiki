@@ -2,7 +2,7 @@
 ## Baseline
 | Variable | Value | Source |
 | --- | --- | --- |
-| Population Baden-Württemberg as of 31. December 2021: | **11,1 Mio.** | [Statistisches Landesamt, 2020](https://www.statistik-bw.de/BevoelkGebiet/Bevoelkerung/99025010.tab?R=LA) |
+| Population Baden-Württemberg as of 31. December 2021: <br>  | **11,1 Mio.** | [Statistisches Landesamt, 2022](https://www.statistik-bw.de/BevoelkGebiet/Bevoelkerung/99025010.tab?R=LA) |
 | Approximation of annual working days: | **205** | [Institut für Arbeitsmarkt- und Berufsforschung, 2021](https://doku.iab.de/arbeitsmarktdaten/AZ_Komponenten.xlsx)
 | Extrapolation  of annual working weeks (5 working days each): | 205/365 = 0.56 <br> 52*0.56 = 29.12 <br> **ca. 30** | _own calculation_ |
 
