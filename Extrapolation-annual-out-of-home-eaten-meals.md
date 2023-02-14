@@ -1,23 +1,24 @@
+# Baden-Württemberg
 ## Baseline
 | Variable | Value | Source |
 | --- | --- | --- |
-| Population Germany as of 31. December 2020: | **11,1 Mio.** | [Statistisches Landesamt, 2020](https://www.statistik-bw.de/BevoelkGebiet/Bevoelkerung/99025010.tab?R=LA) |
+| Population Baden-Württemberg as of 31. December 2021: | **11,1 Mio.** | [Statistisches Landesamt, 2020](https://www.statistik-bw.de/BevoelkGebiet/Bevoelkerung/99025010.tab?R=LA) |
 | Approximation of annual working days: | **205** | [Institut für Arbeitsmarkt- und Berufsforschung, 2021](https://doku.iab.de/arbeitsmarktdaten/AZ_Komponenten.xlsx)
-| Extrapolation  of annual working weeks: | 205/365 = 0.56 <br> 52*0.56 = 29.12 <br> **ca. 30** | _own calculation_ |
+| Extrapolation  of annual working weeks (5 working days each): | 205/365 = 0.56 <br> 52*0.56 = 29.12 <br> **ca. 30** | _own calculation_ |
 
-## Frequency of meals consumed in canteens
+## Regularity of meals consumed in canteens
 _Based on a survey representing Germany as of 2019, [forsa, 2020](https://www.bmel.de/SharedDocs/Downloads/DE/_Ernaehrung/forsa-ernaehrungsreport-2020-tabellen.pdf;jsessionid=49BACA9880EB7DFC1E8D4CF995C3A415.internet2841?__blob=publicationFile&v=3)_
-| Frequency <br> _acc. to survey_ | Frequency as total number | Total number calculation | Percentage <br> _acc. to survey_ | 
+| Reqgularity <br> _acc. to survey_ | Regularity as total number <br> _(meals for one person per year)_ | Total number calculation  | Percentage <br> _acc. to survey_ | 
 | --- | --- | --- | --- |
 | Daily | 205 | _**205** average working days_ | 3% |
-| Multiple times per week | 90 | _2, 3, 4 as the only possible values; <br> average (2 - 4) = 3; <br> 3 days x 30 working weeks = **90**_ | 10% |
+| Multiple times per week | 90 | _average of 2, 3, 4 times per week as the only possible values_; <br> _(since 1 = once per week, and >5 = daily)_; <br> $$\frac{1}{(n-i+1)} \sum_{i=2}^{n=4} i = 3$$ <br> _3 days x 30 working weeks = **90**_ | 10% |
 | Once per week | 30 | _**30** average working weeks_ | 3% |
-| Multiple times per month | 36 | _average of twice (2) and thrice (3) per month; <br> average (2 - 3) = 2.5; <br> 2.5 days x 12 months = **30**_ | 4% |
+| Multiple times per month | 30 | _average of 2, 3 times per month as the only possible values_; <br> _(since 1 = once per month, and >4 = once per week)_; <br> $$\frac{1}{(n-i+1)} \sum_{i=2}^{n=3} i = 2,5$$ _<br> 2.5 days x 12 months = **30**_ | 4% |
 | Once per month | 12 | _**12** months per year_ | 4% |
 | Less | 6 | _average of never (0) and once a month (12) <br> average (0 - 12) = **6**_ | 12% |
 | Never | 0 | _-_| 64% |
 
-## Calculation of meals consumed in German canteens
+## Calculation of meals consumed in canteens in Baden-Württemberg
 | Calculation | Meals in Million |
 | --- | --- |
 | 11.1 Mio x 3% daily consumers x 205 relevant days | 68 |
@@ -27,14 +28,6 @@ _Based on a survey representing Germany as of 2019, [forsa, 2020](https://www.bm
 | 11.1 Mio x 4% monthly consumers x 12 relevant days | 5 |
 | 11.1 Mio x 12% less freq. consumers x 6 relevant days | 8 |
 | **Sum** | **205** |
-
-## Out-of-home-eaten meals for the BW public sector
-| Variable | Value | Source |
-| --- | --- | --- |
-| Public Sector Employees State Baden-Württemberg | 596,605 / 5.4% | [Statistisches Landesamt, 2021](https://www.statistik-bw.de/Service/Veroeff/Monatshefte/20210905#:~:text=596%20605%20Beschäftige%20waren%20am,einen%20Großteil%20des%20Anstiegs%20verantwortlich.) |
-| Calculation | Meals in Million |
-| --- | --- |
-| 205 * 5,4% | **11.07** |
 
 
 ### _Limitations_
