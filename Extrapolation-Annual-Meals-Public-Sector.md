@@ -42,8 +42,9 @@ _Based on the number of full-day schools since they are obliged to provide lunch
 
 | Calculation | Meals in Million p.a. |
 | --- | --- |
-| 4,960,000 German care residents x 13,37% state population percentage | = 663,152 |
-| 663,152 state care residents * 365 days per year| **242,050,480** |
+| 826,667 German care residents x 13,37% state population percentage | = 110,525 |
+| 110,525 state care residents * 365 days per year | **40,341,747** |
+| 40,341,747 annual patient days * 3 meals a day | **121,025,240** |
 
 ## Children Day Care
 | Variable | Value | Source |
@@ -72,7 +73,7 @@ _Based on the number of full-day schools since they are obliged to provide lunch
 | Employees | 11,070,000 |
 | Hospitals | 44,557,167 |
 | Schools | 82,936,514 |
-| Nursing Facilities | 242,050,480 |
+| Nursing Facilities | 121,025,240 |
 | Children Day Care | 35,617,882 |
 | Prisons | 5,475,000 |
-| **Sum** | **421,707,043**
+| **Sum** | **300,681,803**
