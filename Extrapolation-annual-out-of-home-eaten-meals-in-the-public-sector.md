@@ -1,4 +1,6 @@
-# Annual Out-of-home-eaten Meals for the BW Public Sector
+# Baden-Württemberg Public Sector
+Annual out-of-home-eaten meals in the public sector, including state employees, hospitals, schools, nursing facilities, children day care, and prisons
+
 ## Baseline
 | Variable | Value | Source |
 | --- | --- | --- |
