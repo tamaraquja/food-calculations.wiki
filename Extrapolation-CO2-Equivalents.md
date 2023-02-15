@@ -14,7 +14,8 @@ Extrapolation CO2 Equivalents of Out-of-home-eaten Meals in the Public Sector
 ## CO2 Equivalents
 | Calculation | Meals in Million p.a. |
 | --- | --- |
-| 302,625,803 annual meals x 780g CO2e per meal | **= 236,048,126kg** <br> **= 236,048t** |
+| 302,625,803 annual meals x 475g per portion | **= 143,747t** |
+| 302,625,803 annual meals x 780g CO2e per meal | **= 236,048t** |
 | 15,000km annual passenger car milage x 145g CO2 per km | **=2,175,750g CO2 per car per year** <br> **=2,2t CO2 per car per year |
 | 236,048t CO2e annual CO2e for meals eaten in the public sector / 2,2t CO2 per car per year | **= 107,295** |
 
