@@ -15,7 +15,7 @@ Extrapolation CO2 Equivalents of Out-of-home-eaten Meals in the Public Sector
 | Calculation | Market Size |
 | --- | --- |
 | 300,681,803 annual meals x 3,80€ per meal| **= 1,142,590,851.40€** |
-| 205,000,000 annual out-of-home-eaten lunches | **779,000,000** |
+| 205,000,000 annual out-of-home-eaten lunches | **779,000,000€** |
 
 ## CO2 Equivalents
 | Calculation | Meals in Million p.a. |
