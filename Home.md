@@ -1,6 +1,6 @@
 Welcome to the food-calculations wiki!
 
-During our research, we have are often asked about the relevance of what we do.
+During our research, we are often asked about the relevance of what we do.
 "How much impact on our climate does our food really have on our climate?"
 "Can the public sector really be an impactful lever for organic transformation?"
 "How many canteens are there, anyway?"
