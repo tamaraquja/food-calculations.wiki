@@ -11,12 +11,6 @@ Extrapolation CO2 Equivalents of Out-of-home-eaten Meals in the Public Sector
 | Average CO2 balance of a car <br> _Based on a 10-year average from 2012-2022_ | **145g/km** | [Statista, 2023](https://de.statista.com/statistik/daten/studie/399048/umfrage/entwicklung-der-co2-emissionen-von-neuwagen-deutschland/)
 | Annual milage of a passenger car in Germany <br> _Approximation based on the averages of the three available different car engine types | 15,000km | [Kraftfahrt-Bundesamt, 2021](https://www.kba.de/DE/Statistik/Kraftverkehr/VerkehrKilometer/vk_inlaenderfahrleistung/2020/2020_vk_kurzbericht.html#:~:text=Die%20durchschnittliche%20Jahresfahrleistung%20je%20Pkw%20mit%20Diesel-Motor%20ist%20weiter,Jahr%20auf%2010.395%20km%20zurück.)
 
-## Market Size
-| Calculation | Market Size |
-| --- | --- |
-| 300,681,803 annual meals x 3.80€ per meal | **= 1,142,590,851.40€** |
-| 205,000,000 annual out-of-home-eaten lunches x 3.80€ per meal | **= 779,000,000€** |
-
 ## CO2 Equivalents
 | Calculation | Meals in Million p.a. |
 | --- | --- |
