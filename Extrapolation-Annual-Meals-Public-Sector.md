@@ -10,6 +10,7 @@ Annual out-of-home-eaten meals in the public sector, including state employees, 
 | Variable | Value | Source |
 | --- | --- | --- |
 | Public Sector Employees State Baden-Württemberg | **596,605** or **5.4%** | [Statistisches Landesamt, 2021](https://www.statistik-bw.de/Service/Veroeff/Monatshefte/20210905#:~:text=596%20605%20Beschäftige%20waren%20am,einen%20Großteil%20des%20Anstiegs%20verantwortlich.) |
+| Out-of-home eaten meals consumed annually in Baden-Württemberg | **205,000,000** | [Own calculation, 2023](https://github.com/tamaraquja/food-calculations/wiki/Extrapolation-Annual-Meals-Baden-Württemberg) |
 
 | Calculation | Meals in Million p.a. |
 | --- | --- |
@@ -67,7 +68,7 @@ _Based on the number of full-day schools since they are obliged to provide lunch
 | 5,000 state prison inmates * 3 meals per day| **15,000** |
 | 15,000 prison meals per day * 365 days per year | **5,475,000**|
 
-##Sum
+## Sum
 | Sector | Value |
 | --- | --- |
 | Employees | 11,070,000 |
