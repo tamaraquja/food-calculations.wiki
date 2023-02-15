@@ -1,10 +1,10 @@
 Welcome to the food-calculations wiki!
 
 During our research, we are often asked about the relevance of what we do.
-"How much impact on our climate does our food really have on our climate?"
-"Can the public sector really be an impactful lever for organic transformation?"
-"How many canteens are there, anyway?"
-"Is organic agriculture really a solution?"
+<br>"How much impact on our climate does our food really have on our climate?"
+<br>"Can the public sector really be an impactful lever for organic transformation?"
+<br>"How many canteens are there, anyway?"
+<br>"Is organic agriculture really a solution?"
 
 And while we do not have the complete answers to those questions, we do what scientist do (best).
 We dug in some field research, we found some (to the best of our knowledge) reliable numbers and tried to make an educated guess on:
