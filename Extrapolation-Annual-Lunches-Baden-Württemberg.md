@@ -1,5 +1,5 @@
 # Baden-Württemberg
-Extrapolation of the number of out-of-home meals consumed annually in the German federal state of Baden-Württemberg.
+Extrapolation of the number of out-of-home lunches consumed annually in the German federal state of Baden-Württemberg.
 
 ## Baseline
 | Variable | Value | Source |
