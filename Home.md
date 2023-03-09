@@ -11,5 +11,6 @@ We dug into some field research, we found some (to the best of our knowledge) re
 - [How many canteen lunches are eaten in the German federal state of Baden-Württemberg](https://github.com/tamaraquja/food-calculations/wiki/Extrapolation-Annual-Lunches-Baden-Württemberg)
 - [How many out-of-home-eaten meals in the public sector are eaten in Baden-Württemberg](https://github.com/tamaraquja/food-calculations/wiki/Extrapolation-Annual-Meals-Public-Sector)
 - [How many CO2-equivalents the food of the public sector in Baden-Württemberg produces](https://github.com/tamaraquja/food-calculations/wiki/Extrapolation-CO2-Equivalents)
+- [Estimation of the market volumes of out-of-home-catering in Baden-Württemberg](https://github.com/tamaraquja/food-calculations/wiki/Extrapolation-Market-Volumes)
 
 
